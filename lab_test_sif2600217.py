@@ -10,6 +10,7 @@ Original file is located at
 ans_1 = "blue whale"
 ans_2 = "4"
 ans_3 = "white"
+ans_4 = "9"
 score = 0
 
 def questions():
@@ -23,6 +24,9 @@ def questions():
   q3 = str(input("what is the colour of snow?")).lower()
   print(f"current score: {score}")
   print("\n")
+  q4 = str(input("what is 4 + 5?")).lower()
+  print(f"current score: {score}")
+  print("\n")
   track_score()
 
 def track_score():
@@ -33,7 +37,8 @@ def track_score():
     score += 1
   if q3 == ans_3:
     score += 1
-
+  if q4 == ans_4:
+    score += 1
 def score_sts():
   if score == 0:
     print("try again next time")
@@ -43,7 +48,9 @@ def score_sts():
     print("almost")
   elif score == 3:
     print("excellent")
-
+  elif score == 4:
+    print("excellent")
+      
 def display_score():
   print("======== Thanks for joining the quiz =======\n")
   print("Your final score is: " + str(score))
